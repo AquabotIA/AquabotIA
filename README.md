@@ -1,30 +1,29 @@
-# André Rodrigues Camelo
+# Olá, eu sou o Andre 👋
 
-Desenvolvedor Python e Engenheiro de IA | LLMs, agentes de IA e RAG | Líder técnico do drone subaquático Aquabotia
+Desenvolvedor com formação em Análise e Desenvolvimento de Sistemas (ADS) e pós-graduação em Inteligência Artificial.
 
-📍 Águas Lindas de Goiás/GO, Brasília/DF e remoto
+Trabalho com **Python, LLMs e agentes de IA**, e lidero tecnicamente o **Aquabotia**, um drone subaquático autônomo para águas doces, com IA embarcada, IA na borda e IA na nuvem, voltado a medir parâmetros da água e catalogar espécies aquáticas.
 
-## Sobre
+## O que eu faço
 
-Trabalho com Python, LLMs, agentes de IA e RAG. Sou líder técnico do Aquabotia, drone subaquático autônomo para água doce com IA embarcada, de borda e em nuvem, que mede parâmetros de águas doces e cataloga espécies — startup junto à Paihubtech.
+- Agentes de IA com LangGraph, LangChain, CrewAI, MCP e RAG/embeddings
+- APIs com FastAPI, integração com ERP e webhooks
+- SQL e PostgreSQL
+- Docker, filas e workers
+- AWS, GCP e Cloud Run
+- Testes com Pytest
+- Jogos 3D para web e mobile
 
-Formação em ADS e pós-graduação em IA (Facuminas).
+## Projetos em destaque
 
-Disponibilidade: remoto ou presencial, a partir de R$ 5.000.
-
-## Stack
-
-Python, FastAPI, TypeScript/Node.js, SQL/PostgreSQL, Docker, AWS/GCP/Cloud Run, Pytest, LangGraph, LangChain, CrewAI, MCP e RAG/embeddings.
-
-## Projetos
-
-- [Aquabotia 3D — Drone do Lago Paranoá](https://github.com/AquabotIA/aquabotia-3d) — jogo 3D no navegador; jogue em https://aquabotia.github.io/aquabotia-3d/
-- [Aquabotia — drone subaquático autônomo](https://github.com/AquabotIA/aquabotia-drone) — apresentação do projeto do drone para água doce
-- [Agentes de IA com Python](https://github.com/AquabotIA/agentes-ia-python) — portfólio de agentes de IA, LLMs e RAG
-- [auv-paranoa](https://github.com/AquabotIA/auv-paranoa) — documentação da IA de borda/embarcada do Aquabotia
-- [Golf-Brasil-web](https://github.com/AquabotIA/Golf-Brasil-web)
-- [GameCamel](https://github.com/AquabotIA/GameCamel)
+- **auv-paranoa** — documentação técnica de engenharia de software e robótica subaquática com IA na borda e IA embarcada
+- **War-Drone** — robótica, autonomia, IA e simulação de comportamento
+- **Golf-Brasil-web** — jogo de golfe 3D vertical para mobile, em JavaScript
+- **balloon-world-3d** — jogo de balonismo 3D, em JavaScript
+- **GameCamel** — plataforma para criadores independentes de jogos
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/andremanusac)
+- LinkedIn: https://www.linkedin.com/in/andremanusac
+- E-mail: andrecamello77@gmail.com
+- Águas Lindas de Goiás (GO), Brasil
